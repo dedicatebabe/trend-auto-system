@@ -3421,6 +3421,19 @@
       "x_method": "browser",
       "x_error": "X のホームを認識できません。再ログインしてください（python scripts/x_browser_login.py）。",
       "posted_at": "2026-12-05T03:17:41.132002+00:00"
+    },
+    {
+      "product_id": "rakuten:https://item.rakuten.co.jp/dra-shop/4582770079418/",
+      "source": "rakuten",
+      "title": "【1月30日発売/未開封box】バンダイ(BANDAI) ONE PIECEカードゲーム エクストラブースター EAST BLUE 【EB-06】",
+      "url": "https://hb.afl.rakuten.co.jp/ichiba/57942297.91d487a3.57942298.68d03d5d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdra-shop%2F4582770079418%2F&link_type=text&id=0",
+      "article_id": "n_ae0ab9377e",
+      "article_url": "https://dedicatebabe.github.io/trend-auto-system/article_n_ae0ab9377e.html",
+      "tweet_id": "",
+      "reply_id": "",
+      "x_method": "browser",
+      "x_error": "X のホームを認識できません。再ログインしてください（python scripts/x_browser_login.py）。",
+      "posted_at": "2026-12-06T03:17:53.536960+00:00"
     }
   ]
 }
